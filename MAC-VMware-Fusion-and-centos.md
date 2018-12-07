@@ -14,9 +14,9 @@
 
 * now we can configure the share folder in the VMware Fusion, but we can find nothing in /mnt/hgfs.
 * 6 I execute command vmware-hgfsclient and find the share folder name "GitHub"
-* 7 try to execute "mount  -t vmhgfs .host:/shared /mnt/hgfs" and find "Error: cannot mount filesystem: No such device"
+* 7 try to execute "mount  -t vmhgfs .host:/ /mnt/hgfs" and find "Error: cannot mount filesystem: No such device"
 *  so the follows are needed:
-*  yum install open-vm-tools
+*  yum install open-vm-tools   (you should always execute it when you reboot OS)
 *  vmhgfs-fuse .host:/ /mnt/hgfs
 * now I can see the shared folder in /mnt/hgfs/, but I must visit the shared folder with user root.
 * That's not OK . so:
